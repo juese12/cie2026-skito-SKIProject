@@ -1,0 +1,5 @@
+The first instruction of core 0 has commited. Difftest enabled.
+gemv probe m=4 k=17 kp=24 seed=56444f54 cycles=364 y=-30201,8331,7212,14266
+gemv PASS profile=0 checked_rows=4
+Core 0: HIT GOOD TRAP at pc = 0x8000139c
+Process exit 0

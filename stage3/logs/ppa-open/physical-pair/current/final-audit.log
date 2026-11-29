@@ -1,0 +1,11 @@
+[INFO ORD-0030] Using 6 thread(s).
+Found 2090 unannotated drivers.
+Found 0 partially unannotated drivers.
+worst slack max 4.57139
+worst slack min 0.03283
+tns max 0.00000
+tns min 0.00000
+[INFO PSM-0040] All shapes on net VDD are connected.
+[INFO PSM-0040] All shapes on net VSS are connected.
+PPA_ANNOTATION_CONNECTIVITY no_net 173 no_sink 1917 with_sink 0 unmapped 0
+PPA_FINAL_AUDIT_COMPLETE

@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "core_seed": 101,
+  "data_seed": 1447317332,
+  "m": 4,
+  "k": 17,
+  "padded_k": 24,
+  "scalar_products": 68,
+  "result": [
+    -30201,
+    8331,
+    7212,
+    14266
+  ],
+  "verified_core_calls": 9,
+  "difftest": true,
+  "warmup_cycles": 64,
+  "windows": {
+    "rvv": {
+      "start_cycle": 20633,
+      "end_cycle": 20977,
+      "cycles": 344,
+      "core_body_commits": 68,
+      "issued_fu_uops": 16,
+      "fu_opcode": "0x068",
+      "oracle_dots": 0
+    },
+    "dot": {
+      "start_cycle": 21826,
+      "end_cycle": 21948,
+      "cycles": 122,
+      "core_body_commits": 83,
+      "issued_fu_uops": 12,
+      "fu_opcode": "0x160",
+      "oracle_dots": 12
+    },
+    "dot-first": {
+      "start_cycle": 18689,
+      "end_cycle": 19028,
+      "cycles": 339,
+      "core_body_commits": 86,
+      "issued_fu_uops": 12,
+      "fu_opcode": "0x160",
+      "oracle_dots": 12
+    }
+  }
+}

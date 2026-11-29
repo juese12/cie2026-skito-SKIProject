@@ -1,0 +1,46 @@
+The first instruction of core 0 has commited. Difftest enabled.
+iter meta profile=2 first=2 seed=9e3779b9 warm=1 reps=3 directed=17
+iter case=0 m=16 k=64 data=8d60e266 y0=82524,77158,29536,39167,20950,47241,-13011,-60851,-30745,13816,-18286,22893,36431,61098,17980,-51767 ylast=70385,5336,-25387,-21914,-19144,69841,-40213,-8716,-81764,29901,-21578,-5764,-347,-9183,2095,-24527
+iter seq case=0 metric=pack method=legacy cycles=1944,1929,1928,1927
+iter seq case=0 metric=pack method=packed cycles=371,325,325,289
+iter seq case=0 metric=compute method=rvv cycles=852,813,768,768
+iter seq case=0 metric=compute method=legacy cycles=704,697,661,661
+iter seq case=0 metric=compute method=direct cycles=695,669,624,624
+iter seq case=0 metric=compute method=packed cycles=689,647,647,620
+iter seq case=0 metric=single method=rvv cycles=771,770,771,770
+iter seq case=0 metric=single method=legacy cycles=2561,2561,2561,2562
+iter seq case=0 metric=single method=direct cycles=627,627,627,627
+iter seq case=0 metric=single method=packed cycles=943,890,892,899
+iter seq case=0 metric=n2 method=rvv cycles=1556,1628,1499,1478
+iter seq case=0 metric=n2 method=direct cycles=1229,1202,1206,1188
+iter seq case=0 metric=n2 method=packed cycles=1514,1469,1450,1451
+iter seq case=0 metric=n4 method=rvv cycles=2920,2920,2921,2897
+iter seq case=0 metric=n4 method=direct cycles=2314,2303,2303,2304
+iter seq case=0 metric=n4 method=packed cycles=2567,2567,2552,2549
+iter seq case=0 metric=n8 method=rvv cycles=5753,5753,5753,5734
+iter seq case=0 metric=n8 method=direct cycles=4560,4500,4487,4480
+iter seq case=0 metric=n8 method=packed cycles=4804,4802,4794,4784
+iter case=1 m=17 k=65 data=b8984e07 y0=-8268,-34789,17935,19488,-62398,23646,38094,1558,13072,-56333,41167,-18523,-13451,49717,5177,-19888,-54132 ylast=36981,55746,-65450,32598,-2969,35694,44500,15867,-111956,9497,-2824,-47364,72777,53763,-4254,13275,42172
+iter seq case=1 metric=pack method=legacy cycles=2573,2553,2547,2547
+iter seq case=1 metric=pack method=packed cycles=1449,1303,1270,1254
+iter seq case=1 metric=x method=packed cycles=113,103,86,63
+iter seq case=1 metric=compute method=rvv cycles=1216,1109,1074,1074
+iter seq case=1 metric=compute method=legacy cycles=976,911,894,895
+iter seq case=1 metric=compute method=direct cycles=908,854,809,785
+iter seq case=1 metric=compute method=packed cycles=919,860,842,842
+iter seq case=1 metric=single method=rvv cycles=1096,1059,1059,1042
+iter seq case=1 metric=single method=legacy cycles=3479,3441,3431,3418
+iter seq case=1 metric=single method=direct cycles=829,834,789,788
+iter seq case=1 metric=single method=packed cycles=2129,2127,2075,2076
+iter seq case=1 metric=n2 method=rvv cycles=2094,2052,2040,1994
+iter seq case=1 metric=n2 method=direct cycles=1573,1579,1506,1515
+iter seq case=1 metric=n2 method=packed cycles=2920,2909,2899,2907
+iter seq case=1 metric=n4 method=rvv cycles=3966,3905,3890,3892
+iter seq case=1 metric=n4 method=direct cycles=3028,3012,2968,2953
+iter seq case=1 metric=n4 method=packed cycles=4571,4540,4540,4539
+iter seq case=1 metric=n8 method=rvv cycles=7737,7689,7694,7692
+iter seq case=1 metric=n8 method=direct cycles=5798,5813,5834,5814
+iter seq case=1 metric=n8 method=packed cycles=7804,7789,7784,7788
+gemv PASS profile=2 iteration=1 outputs_and_guards=1
+Core 0: HIT GOOD TRAP at pc = 0x8000160c
+[process exit] 0

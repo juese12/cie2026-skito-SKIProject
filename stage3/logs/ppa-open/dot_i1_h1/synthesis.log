@@ -1,0 +1,837 @@
+
+-- Executing script file `map.ys' --
+
+1. Executing Liberty frontend: /tmp/skito-ppa.6ex0m2/NangateOpenCellLibrary_typical.lib
+Imported 135 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv
+Parsing SystemVerilog input from `/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv' to AST representation.
+Generating RTLIL representation for module `\VDot8'.
+Successfully finished Verilog frontend.
+
+3. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1. Analyzing design hierarchy..
+Top module:  \VDot8
+
+3.2. Analyzing design hierarchy..
+Top module:  \VDot8
+Removed 0 unused modules.
+
+4. Executing SYNTH pass.
+
+4.1. Executing HIERARCHY pass (managing design hierarchy).
+
+4.1.1. Analyzing design hierarchy..
+Top module:  \VDot8
+
+4.1.2. Analyzing design hierarchy..
+Top module:  \VDot8
+Removed 0 unused modules.
+
+4.2. Executing PROC pass (convert processes to netlists).
+
+4.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+4.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+4.2.4. Executing PROC_INIT pass (extract init attributes).
+
+4.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+4.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~2 debug messages>
+
+4.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\VDot8.$proc$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:149$26'.
+     1/11: $0\sum[34:0]
+     2/11: $0\products_7[31:0]
+     3/11: $0\products_6[31:0]
+     4/11: $0\products_5[31:0]
+     5/11: $0\products_4[31:0]
+     6/11: $0\products_3[31:0]
+     7/11: $0\products_2[31:0]
+     8/11: $0\products_1[31:0]
+     9/11: $0\products_0[31:0]
+    10/11: $0\sew16S2[0:0]
+    11/11: $0\sew16S1[0:0]
+
+4.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+4.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\VDot8.\sew16S1' using process `\VDot8.$proc$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:149$26'.
+  created $dff cell `$procdff$59' with positive edge clock.
+Creating register for signal `\VDot8.\sew16S2' using process `\VDot8.$proc$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:149$26'.
+  created $dff cell `$procdff$60' with positive edge clock.
+Creating register for signal `\VDot8.\products_0' using process `\VDot8.$proc$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:149$26'.
+  created $dff cell `$procdff$61' with positive edge clock.
+Creating register for signal `\VDot8.\products_1' using process `\VDot8.$proc$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:149$26'.
+  created $dff cell `$procdff$62' with positive edge clock.
+Creating register for signal `\VDot8.\products_2' using process `\VDot8.$proc$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:149$26'.
+  created $dff cell `$procdff$63' with positive edge clock.
+Creating register for signal `\VDot8.\products_3' using process `\VDot8.$proc$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:149$26'.
+  created $dff cell `$procdff$64' with positive edge clock.
+Creating register for signal `\VDot8.\products_4' using process `\VDot8.$proc$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:149$26'.
+  created $dff cell `$procdff$65' with positive edge clock.
+Creating register for signal `\VDot8.\products_5' using process `\VDot8.$proc$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:149$26'.
+  created $dff cell `$procdff$66' with positive edge clock.
+Creating register for signal `\VDot8.\products_6' using process `\VDot8.$proc$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:149$26'.
+  created $dff cell `$procdff$67' with positive edge clock.
+Creating register for signal `\VDot8.\products_7' using process `\VDot8.$proc$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:149$26'.
+  created $dff cell `$procdff$68' with positive edge clock.
+Creating register for signal `\VDot8.\sum' using process `\VDot8.$proc$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:149$26'.
+  created $dff cell `$procdff$69' with positive edge clock.
+
+4.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+4.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 2 empty switches in `\VDot8.$proc$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:149$26'.
+Removing empty process `VDot8.$proc$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:149$26'.
+Cleaned up 2 empty switches.
+
+4.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDot8.
+
+4.3. Executing FLATTEN pass (flatten design).
+
+4.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDot8.
+
+4.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDot8..
+Removed 0 unused cells and 48 unused wires.
+<suppressed ~1 debug messages>
+
+4.6. Executing CHECK pass (checking for obvious problems).
+Checking module VDot8...
+Found and reported 0 problems.
+
+4.7. Executing OPT pass (performing simple optimizations).
+
+4.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDot8.
+
+4.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDot8'.
+Removed a total of 0 cells.
+
+4.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \VDot8..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~30 debug messages>
+
+4.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \VDot8.
+Performed a total of 0 changes.
+
+4.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDot8'.
+Removed a total of 0 cells.
+
+4.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDot8..
+
+4.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDot8.
+
+4.7.9. Finished OPT passes. (There is nothing left to do.)
+
+4.8. Executing FSM pass (extract and optimize FSM).
+
+4.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+4.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+4.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+4.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDot8..
+
+4.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+4.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+4.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+4.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+4.9. Executing OPT pass (performing simple optimizations).
+
+4.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDot8.
+
+4.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDot8'.
+Removed a total of 0 cells.
+
+4.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \VDot8..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~30 debug messages>
+
+4.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \VDot8.
+Performed a total of 0 changes.
+
+4.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDot8'.
+Removed a total of 0 cells.
+
+4.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$69 ($dff) from module VDot8 (D = $add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:179$35_Y, Q = \sum).
+Adding EN signal on $procdff$68 ($dff) from module VDot8 (D = $mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:174$34_Y, Q = \products_7).
+Adding EN signal on $procdff$67 ($dff) from module VDot8 (D = $mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:171$33_Y, Q = \products_6).
+Adding EN signal on $procdff$66 ($dff) from module VDot8 (D = $mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:168$32_Y, Q = \products_5).
+Adding EN signal on $procdff$65 ($dff) from module VDot8 (D = $mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:165$31_Y, Q = \products_4).
+Adding EN signal on $procdff$64 ($dff) from module VDot8 (D = $mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:162$30_Y, Q = \products_3).
+Adding EN signal on $procdff$63 ($dff) from module VDot8 (D = $mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:159$29_Y, Q = \products_2).
+Adding EN signal on $procdff$62 ($dff) from module VDot8 (D = $mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:156$28_Y, Q = \products_1).
+Adding EN signal on $procdff$61 ($dff) from module VDot8 (D = $mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:153$27_Y, Q = \products_0).
+Adding EN signal on $procdff$60 ($dff) from module VDot8 (D = \sew16S1, Q = \sew16S2).
+Adding EN signal on $procdff$59 ($dff) from module VDot8 (D = \io_sew16, Q = \sew16S1).
+
+4.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDot8..
+Removed 11 unused cells and 11 unused wires.
+<suppressed ~12 debug messages>
+
+4.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDot8.
+
+4.9.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \VDot8..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~19 debug messages>
+
+4.9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \VDot8.
+Performed a total of 0 changes.
+
+4.9.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDot8'.
+Removed a total of 0 cells.
+
+4.9.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDot8..
+
+4.9.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDot8.
+
+4.9.16. Finished OPT passes. (There is nothing left to do.)
+
+4.10. Executing WREDUCE pass (reducing word size of cells).
+Converting cell VDot8.$add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:143$20 ($add) from unsigned to signed.
+Removed top 1 bits (of 33) from port A of cell VDot8.$add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:143$20 ($add).
+Removed top 1 bits (of 33) from port B of cell VDot8.$add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:143$20 ($add).
+Converting cell VDot8.$add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:144$21 ($add) from unsigned to signed.
+Removed top 1 bits (of 33) from port A of cell VDot8.$add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:144$21 ($add).
+Removed top 1 bits (of 33) from port B of cell VDot8.$add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:144$21 ($add).
+Converting cell VDot8.$add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:145$22 ($add) from unsigned to signed.
+Removed top 1 bits (of 33) from port A of cell VDot8.$add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:145$22 ($add).
+Removed top 1 bits (of 33) from port B of cell VDot8.$add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:145$22 ($add).
+Converting cell VDot8.$add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:146$23 ($add) from unsigned to signed.
+Removed top 1 bits (of 33) from port A of cell VDot8.$add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:146$23 ($add).
+Removed top 1 bits (of 33) from port B of cell VDot8.$add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:146$23 ($add).
+Converting cell VDot8.$add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:147$24 ($add) from unsigned to signed.
+Removed top 1 bits (of 34) from port A of cell VDot8.$add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:147$24 ($add).
+Removed top 1 bits (of 34) from port B of cell VDot8.$add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:147$24 ($add).
+Converting cell VDot8.$add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:148$25 ($add) from unsigned to signed.
+Removed top 1 bits (of 34) from port A of cell VDot8.$add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:148$25 ($add).
+Removed top 1 bits (of 34) from port B of cell VDot8.$add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:148$25 ($add).
+Converting cell VDot8.$mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:153$27 ($mul) from unsigned to signed.
+Removed top 16 bits (of 32) from port A of cell VDot8.$mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:153$27 ($mul).
+Removed top 16 bits (of 32) from port B of cell VDot8.$mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:153$27 ($mul).
+Converting cell VDot8.$mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:156$28 ($mul) from unsigned to signed.
+Removed top 16 bits (of 32) from port A of cell VDot8.$mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:156$28 ($mul).
+Removed top 16 bits (of 32) from port B of cell VDot8.$mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:156$28 ($mul).
+Converting cell VDot8.$mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:159$29 ($mul) from unsigned to signed.
+Removed top 16 bits (of 32) from port A of cell VDot8.$mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:159$29 ($mul).
+Removed top 16 bits (of 32) from port B of cell VDot8.$mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:159$29 ($mul).
+Converting cell VDot8.$mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:162$30 ($mul) from unsigned to signed.
+Removed top 16 bits (of 32) from port A of cell VDot8.$mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:162$30 ($mul).
+Removed top 16 bits (of 32) from port B of cell VDot8.$mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:162$30 ($mul).
+Converting cell VDot8.$mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:165$31 ($mul) from unsigned to signed.
+Removed top 16 bits (of 32) from port A of cell VDot8.$mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:165$31 ($mul).
+Removed top 16 bits (of 32) from port B of cell VDot8.$mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:165$31 ($mul).
+Converting cell VDot8.$mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:168$32 ($mul) from unsigned to signed.
+Removed top 16 bits (of 32) from port A of cell VDot8.$mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:168$32 ($mul).
+Removed top 16 bits (of 32) from port B of cell VDot8.$mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:168$32 ($mul).
+Converting cell VDot8.$mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:171$33 ($mul) from unsigned to signed.
+Removed top 16 bits (of 32) from port A of cell VDot8.$mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:171$33 ($mul).
+Removed top 16 bits (of 32) from port B of cell VDot8.$mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:171$33 ($mul).
+Converting cell VDot8.$mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:174$34 ($mul) from unsigned to signed.
+Removed top 16 bits (of 32) from port A of cell VDot8.$mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:174$34 ($mul).
+Removed top 16 bits (of 32) from port B of cell VDot8.$mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:174$34 ($mul).
+Converting cell VDot8.$add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:179$35 ($add) from unsigned to signed.
+Removed top 1 bits (of 35) from port A of cell VDot8.$add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:179$35 ($add).
+Removed top 1 bits (of 35) from port B of cell VDot8.$add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:179$35 ($add).
+Removed top 64 bits (of 128) from mux cell VDot8.$ternary$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:212$36 ($mux).
+
+4.11. Executing PEEPOPT pass (run peephole optimizers).
+
+4.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDot8..
+
+4.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module VDot8:
+  creating $macc model for $add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:143$20 ($add).
+  creating $macc model for $add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:144$21 ($add).
+  creating $macc model for $add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:145$22 ($add).
+  creating $macc model for $add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:146$23 ($add).
+  creating $macc model for $add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:147$24 ($add).
+  creating $macc model for $add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:148$25 ($add).
+  creating $macc model for $add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:179$35 ($add).
+  creating $macc model for $mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:153$27 ($mul).
+  creating $macc model for $mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:156$28 ($mul).
+  creating $macc model for $mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:159$29 ($mul).
+  creating $macc model for $mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:162$30 ($mul).
+  creating $macc model for $mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:165$31 ($mul).
+  creating $macc model for $mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:168$32 ($mul).
+  creating $macc model for $mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:171$33 ($mul).
+  creating $macc model for $mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:174$34 ($mul).
+  merging $macc model for $add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:147$24 into $add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:179$35.
+  merging $macc model for $add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:143$20 into $add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:179$35.
+  merging $macc model for $add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:148$25 into $add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:179$35.
+  merging $macc model for $add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:145$22 into $add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:179$35.
+  merging $macc model for $add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:144$21 into $add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:179$35.
+  merging $macc model for $add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:146$23 into $add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:179$35.
+  creating $macc cell for $mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:156$28: $auto$alumacc.cc:365:replace_macc$81
+  creating $macc cell for $mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:153$27: $auto$alumacc.cc:365:replace_macc$82
+  creating $macc cell for $add$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:179$35: $auto$alumacc.cc:365:replace_macc$83
+  creating $macc cell for $mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:165$31: $auto$alumacc.cc:365:replace_macc$84
+  creating $macc cell for $mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:159$29: $auto$alumacc.cc:365:replace_macc$85
+  creating $macc cell for $mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:174$34: $auto$alumacc.cc:365:replace_macc$86
+  creating $macc cell for $mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:168$32: $auto$alumacc.cc:365:replace_macc$87
+  creating $macc cell for $mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:171$33: $auto$alumacc.cc:365:replace_macc$88
+  creating $macc cell for $mul$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:162$30: $auto$alumacc.cc:365:replace_macc$89
+  created 0 $alu and 9 $macc cells.
+
+4.14. Executing SHARE pass (SAT-based resource sharing).
+
+4.15. Executing OPT pass (performing simple optimizations).
+
+4.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDot8.
+
+4.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDot8'.
+Removed a total of 0 cells.
+
+4.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \VDot8..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~19 debug messages>
+
+4.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \VDot8.
+Performed a total of 0 changes.
+
+4.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDot8'.
+Removed a total of 0 cells.
+
+4.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDot8..
+Removed 6 unused cells and 6 unused wires.
+<suppressed ~12 debug messages>
+
+4.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDot8.
+
+4.15.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.15.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \VDot8..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~19 debug messages>
+
+4.15.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \VDot8.
+Performed a total of 0 changes.
+
+4.15.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDot8'.
+Removed a total of 0 cells.
+
+4.15.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.15.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDot8..
+
+4.15.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDot8.
+
+4.15.16. Finished OPT passes. (There is nothing left to do.)
+
+4.16. Executing MEMORY pass.
+
+4.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+4.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+4.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+4.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+4.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+4.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDot8..
+
+4.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+4.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+4.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDot8..
+
+4.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+4.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDot8..
+
+4.18. Executing OPT pass (performing simple optimizations).
+
+4.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDot8.
+
+4.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDot8'.
+Removed a total of 0 cells.
+
+4.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDot8..
+
+4.18.5. Finished fast OPT passes.
+
+4.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+4.20. Executing OPT pass (performing simple optimizations).
+
+4.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDot8.
+
+4.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDot8'.
+Removed a total of 0 cells.
+
+4.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \VDot8..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~19 debug messages>
+
+4.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \VDot8.
+    Consolidated identical input bits for $mux cell $ternary$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:112$4:
+      Old ports: A={ \isolatedVs1 [7] \isolatedVs1 [7] \isolatedVs1 [7] \isolatedVs1 [7] \isolatedVs1 [7] \isolatedVs1 [7] \isolatedVs1 [7] \isolatedVs1 [7] \isolatedVs1 [7:0] }, B=\isolatedVs1 [15:0], Y=\_products_0_T_4
+      New ports: A={ \isolatedVs1 [7] \isolatedVs1 [7] \isolatedVs1 [7] \isolatedVs1 [7] \isolatedVs1 [7] \isolatedVs1 [7] \isolatedVs1 [7] \isolatedVs1 [7] }, B=\isolatedVs1 [15:8], Y=\_products_0_T_4 [15:8]
+      New connections: \_products_0_T_4 [7:0] = \isolatedVs1 [7:0]
+    Consolidated identical input bits for $mux cell $ternary$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:114$5:
+      Old ports: A={ \isolatedVs2 [7] \isolatedVs2 [7] \isolatedVs2 [7] \isolatedVs2 [7] \isolatedVs2 [7] \isolatedVs2 [7] \isolatedVs2 [7] \isolatedVs2 [7] \isolatedVs2 [7:0] }, B=\isolatedVs2 [15:0], Y=\_products_0_T_10
+      New ports: A={ \isolatedVs2 [7] \isolatedVs2 [7] \isolatedVs2 [7] \isolatedVs2 [7] \isolatedVs2 [7] \isolatedVs2 [7] \isolatedVs2 [7] \isolatedVs2 [7] }, B=\isolatedVs2 [15:8], Y=\_products_0_T_10 [15:8]
+      New connections: \_products_0_T_10 [7:0] = \isolatedVs2 [7:0]
+    Consolidated identical input bits for $mux cell $ternary$/tmp/skito-ppa-formal.OVqh6R/fixture/dot_i1_h1.sv:212$36:
+      Old ports: A={ 32'00000000000000000000000000000000 \sum [31:0] }, B={ \sum [34] \sum [34] \sum [34] \sum [34] \sum [34] \sum [34] \sum [34] \sum [34] \sum [34] \sum [34] \sum [34] \sum [34] \sum [34] \sum [34] \sum [34] \sum [34] \sum [34] \sum [34] \sum [34] \sum [34] \sum [34] \sum [34] \sum [34] \sum [34] \sum [34] \sum [34] \sum [34] \sum [34] \sum [34] \sum }, Y=\io_result [63:0]
+      New ports: A=3'000, B=\sum [34:32], Y=\io_result [34:32]
+      New connections: { \io_result [63:35] \io_result [31:0] } = { \io_result [34] \io_result [34] \io_result [34] \io_result [34] \io_result [34] \io_result [34] \io_result [34] \io_result [34] \io_result [34] \io_result [34] \io_result [34] \io_result [34] \io_result [34] \io_result [34] \io_result [34] \io_result [34] \io_result [34] \io_result [34] \io_result [34] \io_result [34] \io_result [34] \io_result [34] \io_result [34] \io_result [34] \io_result [34] \io_result [34] \io_result [34] \io_result [34] \io_result [34] \sum [31:0] }
+  Optimizing cells in module \VDot8.
+Performed a total of 3 changes.
+
+4.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDot8'.
+Removed a total of 0 cells.
+
+4.20.6. Executing OPT_SHARE pass.
+
+4.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDot8..
+
+4.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDot8.
+
+4.20.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.20.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \VDot8..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~19 debug messages>
+
+4.20.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \VDot8.
+Performed a total of 0 changes.
+
+4.20.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDot8'.
+Removed a total of 0 cells.
+
+4.20.14. Executing OPT_SHARE pass.
+
+4.20.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.20.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDot8..
+
+4.20.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDot8.
+
+4.20.18. Finished OPT passes. (There is nothing left to do.)
+
+4.21. Executing TECHMAP pass (map to technology primitives).
+
+4.21.1. Executing Verilog-2005 frontend: /tmp/skito-ppa.6ex0m2/tools/usr/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/tmp/skito-ppa.6ex0m2/tools/usr/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+4.21.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $and.
+Using extmapper maccmap for cells of type $macc_v2.
+  add \_products_1_T_4 * \_products_1_T_10 (16x16 bits, signed)
+  add \products_0 (32 bits, signed)
+  add \products_4 (32 bits, signed)
+  add \products_2 (32 bits, signed)
+  add \products_1 (32 bits, signed)
+  add \products_6 (32 bits, signed)
+  add \products_5 (32 bits, signed)
+  add \products_3 (32 bits, signed)
+  add \products_7 (32 bits, signed)
+  add { \_products_0_T_4 [15:8] \isolatedVs1 [7:0] } * { \_products_0_T_10 [15:8] \isolatedVs2 [7:0] } (16x16 bits, signed)
+  add \_products_7_T_4 * \_products_7_T_10 (16x16 bits, signed)
+  add \_products_2_T_4 * \_products_2_T_10 (16x16 bits, signed)
+  add \_products_6_T_4 * \_products_6_T_10 (16x16 bits, signed)
+  add \_products_3_T_4 * \_products_3_T_10 (16x16 bits, signed)
+  add \_products_5_T_4 * \_products_5_T_10 (16x16 bits, signed)
+  add \_products_4_T_4 * \_products_4_T_10 (16x16 bits, signed)
+Using extmapper simplemap for cells of type $dffe.
+Using extmapper simplemap for cells of type $not.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000100000 for cells of type $fa.
+Using template $paramod$fbc7873bff55778c0b3173955b7e4bce1d9d6834\_90_alu for cells of type $alu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000100011 for cells of type $fa.
+Using template $paramod$46bb7404051772a584cf91a8bfdc4832ffc1d8ba\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000100000 for cells of type $lcu.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000100011 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~2712 debug messages>
+
+4.22. Executing OPT pass (performing simple optimizations).
+
+4.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDot8.
+<suppressed ~7291 debug messages>
+
+4.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDot8'.
+<suppressed ~12693 debug messages>
+Removed a total of 4231 cells.
+
+4.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDot8..
+Removed 464 unused cells and 1748 unused wires.
+<suppressed ~465 debug messages>
+
+4.22.5. Finished fast OPT passes.
+
+4.23. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `VDot8'. Setting top module to VDot8.
+
+4.23.1. Analyzing design hierarchy..
+Top module:  \VDot8
+
+4.23.2. Analyzing design hierarchy..
+Top module:  \VDot8
+Removed 0 unused modules.
+
+4.24. Printing statistics.
+
+=== VDot8 ===
+
+   Number of wires:               1572
+   Number of wire bits:          27821
+   Number of public wires:          37
+   Number of public wire bits:    1194
+   Number of ports:                  7
+   Number of port bits:            388
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              16040
+     $_AND_                       7435
+     $_DFFE_PP_                    293
+     $_MUX_                        499
+     $_NOT_                        128
+     $_OR_                        2571
+     $_XOR_                       5114
+
+4.25. Executing CHECK pass (checking for obvious problems).
+Checking module VDot8...
+Found and reported 0 problems.
+
+5. Executing CHECK pass (checking for obvious problems).
+Checking module VDot8...
+Found and reported 0 problems.
+
+6. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+7. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+7.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~8 debug messages>
+Mapping DFF cells in module `\VDot8':
+  mapped 293 $_DFF_P_ cells to \DFF_X1 cells.
+
+8. Executing ABC pass (technology mapping using ABC).
+
+8.1. Extracting gate netlist of module `\VDot8' to `<abc-temp-dir>/input.blif'..
+Extracted 16040 gates and 16593 wires to a netlist network with 552 inputs and 296 outputs.
+
+8.1.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /tmp/skito-ppa.6ex0m2/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.05 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "TAPCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/tmp/skito-ppa.6ex0m2/NangateOpenCellLibrary_typical.lib" has 90 cells (35 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use).  Time =     0.07 sec
+ABC: Memory =   11.38 MB. Time =     0.07 sec
+ABC: Warning: Detected 2 multi-output gates (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+8.1.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:      496
+ABC RESULTS:           AND3_X1 cells:      312
+ABC RESULTS:           AND4_X1 cells:       42
+ABC RESULTS:         AOI211_X1 cells:       70
+ABC RESULTS:          AOI21_X1 cells:     1266
+ABC RESULTS:         AOI221_X1 cells:       14
+ABC RESULTS:          AOI22_X1 cells:      204
+ABC RESULTS:            INV_X1 cells:     1093
+ABC RESULTS:           MUX2_X1 cells:       96
+ABC RESULTS:          NAND2_X1 cells:     2248
+ABC RESULTS:          NAND3_X1 cells:      479
+ABC RESULTS:          NAND4_X1 cells:       53
+ABC RESULTS:           NOR2_X1 cells:     2036
+ABC RESULTS:           NOR3_X1 cells:      409
+ABC RESULTS:           NOR4_X1 cells:       42
+ABC RESULTS:         OAI211_X1 cells:      105
+ABC RESULTS:          OAI21_X1 cells:     1342
+ABC RESULTS:         OAI221_X1 cells:       19
+ABC RESULTS:          OAI22_X1 cells:      229
+ABC RESULTS:          OAI33_X1 cells:       20
+ABC RESULTS:            OR2_X1 cells:      406
+ABC RESULTS:            OR3_X1 cells:      249
+ABC RESULTS:            OR4_X1 cells:       15
+ABC RESULTS:          XNOR2_X1 cells:     2365
+ABC RESULTS:           XOR2_X1 cells:     1811
+ABC RESULTS:        internal signals:    15745
+ABC RESULTS:           input signals:      552
+ABC RESULTS:          output signals:      296
+Removing temp directory.
+Removed 0 unused cells and 2402 unused wires.
+
+9. Executing CHECK pass (checking for obvious problems).
+Checking module VDot8...
+Found and reported 0 problems.
+
+10. Printing statistics.
+
+=== VDot8 ===
+
+   Number of wires:              15729
+   Number of wire bits:          16392
+   Number of public wires:          18
+   Number of public wire bits:     681
+   Number of ports:                  7
+   Number of port bits:            388
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              15714
+     AND2_X1                       496
+     AND3_X1                       312
+     AND4_X1                        42
+     AOI211_X1                      70
+     AOI21_X1                     1266
+     AOI221_X1                      14
+     AOI22_X1                      204
+     DFF_X1                        293
+     INV_X1                       1093
+     MUX2_X1                        96
+     NAND2_X1                     2248
+     NAND3_X1                      479
+     NAND4_X1                       53
+     NOR2_X1                      2036
+     NOR3_X1                       409
+     NOR4_X1                        42
+     OAI211_X1                     105
+     OAI21_X1                     1342
+     OAI221_X1                      19
+     OAI22_X1                      229
+     OAI33_X1                       20
+     OR2_X1                        406
+     OR3_X1                        249
+     OR4_X1                         15
+     XNOR2_X1                     2365
+     XOR2_X1                      1811
+
+   Chip area for module '\VDot8': 18710.174000
+     of which used for sequential elements: 1324.946000 (7.08%)
+
+11. Executing Verilog backend.
+Dumping module `\VDot8'.

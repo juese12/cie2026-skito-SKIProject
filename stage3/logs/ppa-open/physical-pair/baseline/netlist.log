@@ -1,0 +1,28 @@
+
+-- Running command `read_liberty -lib "nangate45/lib/NangateOpenCellLibrary_typical.lib"; read_verilog "mapped-inputs/vimac_baseline/mapped.v"; hierarchy -check -top VimacMeasured; hilomap -hicell LOGIC1_X1 Z -locell LOGIC0_X1 Z -singleton; check -mapped -assert; write_verilog -noattr -noexpr -simple-lhs input.v' --
+
+1. Executing Liberty frontend: nangate45/lib/NangateOpenCellLibrary_typical.lib
+Imported 135 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: mapped-inputs/vimac_baseline/mapped.v
+Parsing Verilog input from `mapped-inputs/vimac_baseline/mapped.v' to AST representation.
+Generating RTLIL representation for module `\VimacMeasured'.
+Successfully finished Verilog frontend.
+
+3. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1. Analyzing design hierarchy..
+Top module:  \VimacMeasured
+
+3.2. Analyzing design hierarchy..
+Top module:  \VimacMeasured
+Removed 0 unused modules.
+
+4. Executing HILOMAP pass (mapping to constant drivers).
+
+5. Executing CHECK pass (checking for obvious problems).
+Checking module VimacMeasured...
+Found and reported 0 problems.
+
+6. Executing Verilog backend.
+Dumping module `\VimacMeasured'.

@@ -1,0 +1,82 @@
+{
+  "block": "VimacMeasured",
+  "clock_period_ns": 10,
+  "corner": "Nangate45 typical TT, 1.10 V, 25 C",
+  "die_um": [
+    500,
+    500
+  ],
+  "core_area_um2": 229704.3,
+  "matched_signal_pins": 887,
+  "variants": {
+    "baseline": {
+      "design_cell_area_um2": 70201,
+      "core_utilization_pct": 31,
+      "placed_instances": 59050,
+      "detailed_router_wire_length_um": 1501374,
+      "detailed_router_vias": 468461,
+      "clock_buffers_inserted": 197,
+      "clock_sinks": 1667,
+      "rcx_extracted_nets": 67987,
+      "setup_slack_ns": 4.50632,
+      "hold_slack_ns": 0.00704,
+      "setup_tns_ns": 0.0,
+      "hold_tns_ns": 0.0,
+      "detailed_router_violations": 0,
+      "power_grid_shapes_connected": [
+        "VDD",
+        "VSS"
+      ],
+      "supply_reconnect_preserves_signal_def": true,
+      "unannotated_drivers": 1707,
+      "unannotated_driver_details": {
+        "no_net": 57,
+        "no_sink": 1650,
+        "with_sink": 0,
+        "unmapped": 0
+      },
+      "partially_unannotated_drivers": 0,
+      "worst_setup_rtl": [
+        "dut.vimacs_1.sewS1_oneHot[0]",
+        "dut.vimacs_1.walOut_r[127]"
+      ]
+    },
+    "current": {
+      "design_cell_area_um2": 89360,
+      "core_utilization_pct": 39,
+      "placed_instances": 75074,
+      "detailed_router_wire_length_um": 1879630,
+      "detailed_router_vias": 582560,
+      "clock_buffers_inserted": 325,
+      "clock_sinks": 1960,
+      "rcx_extracted_nets": 84191,
+      "setup_slack_ns": 4.57139,
+      "hold_slack_ns": 0.03283,
+      "setup_tns_ns": 0.0,
+      "hold_tns_ns": 0.0,
+      "detailed_router_violations": 0,
+      "power_grid_shapes_connected": [
+        "VDD",
+        "VSS"
+      ],
+      "supply_reconnect_preserves_signal_def": true,
+      "unannotated_drivers": 2090,
+      "unannotated_driver_details": {
+        "no_net": 173,
+        "no_sink": 1917,
+        "with_sink": 0,
+        "unmapped": 0
+      },
+      "partially_unannotated_drivers": 0,
+      "worst_setup_rtl": [
+        "dut.vimacs_1.sewS1_oneHot[0]",
+        "dut.vimacs_1.walOut_r[127]"
+      ]
+    }
+  },
+  "current_increase_pct": {
+    "design_cell_area_um2": 27.29163,
+    "detailed_router_wire_length_um": 25.19399,
+    "detailed_router_vias": 24.35614
+  }
+}

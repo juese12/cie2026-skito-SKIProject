@@ -1,0 +1,27 @@
+{
+  "vimac_dependencies": [
+    "VIMacSrcTypeModule",
+    "VecDataSplitModule",
+    "VIMac64b",
+    "Mgu",
+    "ByteMaskTailGen",
+    "UIntToContLow1s",
+    "UIntToContLow0s",
+    "MaskExtractor",
+    "VDot8"
+  ],
+  "stimuli": {
+    "continuous": {
+      "cycles": 193,
+      "valid_dots": 192
+    },
+    "mixed": {
+      "cycles": 193,
+      "valid_dots": 96
+    },
+    "idle": {
+      "cycles": 193,
+      "valid_dots": 0
+    }
+  }
+}

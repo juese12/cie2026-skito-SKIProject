@@ -1,0 +1,110 @@
+{
+  "status": "PASS",
+  "clock_ns": 10,
+  "stimulus_seed": 2026,
+  "scope": "VimacMeasured full mapped interface",
+  "matching_ordinary_workloads": {
+    "stream": {
+      "cycles": 257,
+      "valid_outputs": 256,
+      "identical_gate_outputs": true,
+      "matching_primary_input_activity_bits": 736,
+      "vimac_baseline": {
+        "annotation_pins": 207736,
+        "unannotated_pins": 0,
+        "internal_mw": 5.44068031,
+        "switching_mw": 4.80522634,
+        "dynamic_mw": 10.24590665,
+        "leakage_mw": 1.63704413,
+        "total_mw": 11.8829506
+      },
+      "vimac_current": {
+        "annotation_pins": 261273,
+        "unannotated_pins": 0,
+        "internal_mw": 5.69146965,
+        "switching_mw": 4.86290082,
+        "dynamic_mw": 10.55437047,
+        "leakage_mw": 2.0988062,
+        "total_mw": 12.6531767
+      },
+      "delta_mw": {
+        "dynamic_mw": 0.30846382000000006,
+        "leakage_mw": 0.4617620699999998,
+        "total_mw": 0.7702261000000004
+      },
+      "relative_change": {
+        "dynamic_percent": 3.0106054108935303,
+        "leakage_percent": 28.207063055777233,
+        "total_percent": 6.481774821145855
+      }
+    },
+    "burst": {
+      "cycles": 257,
+      "valid_outputs": 128,
+      "identical_gate_outputs": true,
+      "matching_primary_input_activity_bits": 736,
+      "vimac_baseline": {
+        "annotation_pins": 207736,
+        "unannotated_pins": 0,
+        "internal_mw": 3.62770702,
+        "switching_mw": 3.11637623,
+        "dynamic_mw": 6.74408325,
+        "leakage_mw": 1.62710762,
+        "total_mw": 8.3711911
+      },
+      "vimac_current": {
+        "annotation_pins": 261273,
+        "unannotated_pins": 0,
+        "internal_mw": 3.86990886,
+        "switching_mw": 3.16271279,
+        "dynamic_mw": 7.03262165,
+        "leakage_mw": 2.08039675,
+        "total_mw": 9.1130184
+      },
+      "delta_mw": {
+        "dynamic_mw": 0.2885384000000002,
+        "leakage_mw": 0.4532891299999997,
+        "total_mw": 0.7418272999999989
+      },
+      "relative_change": {
+        "dynamic_percent": 4.278393212302061,
+        "leakage_percent": 27.858583195621666,
+        "total_percent": 8.861669637430673
+      }
+    },
+    "idle": {
+      "cycles": 257,
+      "valid_outputs": 0,
+      "identical_gate_outputs": true,
+      "matching_primary_input_activity_bits": 736,
+      "vimac_baseline": {
+        "annotation_pins": 207736,
+        "unannotated_pins": 0,
+        "internal_mw": 1.16987422,
+        "switching_mw": 0.026396121,
+        "dynamic_mw": 1.196270341,
+        "leakage_mw": 1.62133167,
+        "total_mw": 2.8176019
+      },
+      "vimac_current": {
+        "annotation_pins": 261273,
+        "unannotated_pins": 0,
+        "internal_mw": 1.37643772,
+        "switching_mw": 0.0332088457,
+        "dynamic_mw": 1.4096465657,
+        "leakage_mw": 2.06660223,
+        "total_mw": 3.47624882
+      },
+      "delta_mw": {
+        "dynamic_mw": 0.21337622469999995,
+        "leakage_mw": 0.44527056,
+        "total_mw": 0.6586469199999998
+      },
+      "relative_change": {
+        "dynamic_percent": 17.836789677626886,
+        "leakage_percent": 27.46326172731826,
+        "total_percent": 23.37615260693854
+      }
+    }
+  }
+}

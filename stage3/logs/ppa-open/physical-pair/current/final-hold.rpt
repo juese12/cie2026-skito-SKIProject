@@ -1,0 +1,76 @@
+Startpoint: reset (input port clocked by clk)
+Endpoint: _150874_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock clk (rise edge)
+   0.00000    0.00000   clock network delay (propagated)
+   0.20000    0.20000 v input external delay
+   0.00000    0.20000 v reset (in)
+   0.04371    0.24371 v hold5091/Z (BUF_X1)
+   0.02575    0.26946 v hold5086/Z (BUF_X1)
+   0.02524    0.29470 v hold5083/Z (BUF_X1)
+   0.02655    0.32125 v hold5087/Z (BUF_X1)
+   0.02282    0.34407 v hold5081/Z (BUF_X2)
+   0.02593    0.37000 v hold5088/Z (BUF_X1)
+   0.04016    0.41016 v hold5084/Z (BUF_X2)
+   0.06852    0.47868 v hold5089/Z (BUF_X2)
+   0.03287    0.51156 ^ _075638_/ZN (INV_X1)
+   0.00003    0.51159 ^ _150874_/RN (DFFR_X1)
+              0.51159   data arrival time
+
+   0.00000    0.00000   clock clk (rise edge)
+   0.00000    0.00000   clock source latency
+   0.00000    0.00000 ^ clock (in)
+   0.06744    0.06744 ^ clkbuf_0_clock/Z (CLKBUF_X3)
+   0.10228    0.16972 ^ clkbuf_2_1_0_clock/Z (CLKBUF_X3)
+   0.05494    0.22466 ^ clkbuf_6_28_0_clock/Z (CLKBUF_X3)
+   0.04852    0.27318 ^ clkbuf_8_115__f_clock/Z (CLKBUF_X3)
+   0.00083    0.27401 ^ _150874_/CK (DFFR_X1)
+   0.00000    0.27401   clock reconvergence pessimism
+   0.20251    0.47652   library removal time
+              0.47652   data required time
+---------------------------------------------------------------
+              0.47652   data required time
+             -0.51159   data arrival time
+---------------------------------------------------------------
+              0.03506   slack (MET)
+
+
+Startpoint: io_in_bits_data_src_1[16] (input port clocked by clk)
+Endpoint: _150029_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock clk (rise edge)
+   0.00000    0.00000   clock network delay (propagated)
+   0.20000    0.20000 ^ input external delay
+   0.00000    0.20000 ^ io_in_bits_data_src_1[16] (in)
+   0.02586    0.22586 v _119938_/ZN (AOI21_X1)
+   0.05650    0.28236 v place3119/Z (BUF_X2)
+   0.04336    0.32572 ^ _120401_/ZN (OAI221_X1)
+   0.00004    0.32575 ^ _150029_/D (DFF_X1)
+              0.32575   data arrival time
+
+   0.00000    0.00000   clock clk (rise edge)
+   0.00000    0.00000   clock source latency
+   0.00000    0.00000 ^ clock (in)
+   0.06744    0.06744 ^ clkbuf_0_clock/Z (CLKBUF_X3)
+   0.11256    0.18000 ^ clkbuf_2_3_0_clock/Z (CLKBUF_X3)
+   0.05709    0.23709 ^ clkbuf_6_49_0_clock/Z (CLKBUF_X3)
+   0.04428    0.28137 ^ clkbuf_8_197__f_clock/Z (CLKBUF_X3)
+   0.00053    0.28190 ^ _150029_/CK (DFF_X1)
+   0.00000    0.28190   clock reconvergence pessimism
+   0.01103    0.29293   library hold time
+              0.29293   data required time
+---------------------------------------------------------------
+              0.29293   data required time
+             -0.32575   data arrival time
+---------------------------------------------------------------
+              0.03283   slack (MET)
+
+

@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "clock_ns": 10,
+  "scope": "current synthesized VimacMeasured netlist; pre-layout",
+  "pins": {
+    "product": 256,
+    "sum": 35,
+    "mode": 1
+  },
+  "modes": {
+    "e8": {
+      "input_to_product": {
+        "start": "io_in_bits_data_src_0[63]",
+        "end": "products_7[30]",
+        "slack_ns": 7.77478,
+        "budget_ns": 2.22522
+      },
+      "product_to_sum": {
+        "start": "products_0[2]",
+        "end": "sum[34]",
+        "slack_ns": 8.16403,
+        "budget_ns": 1.83597
+      },
+      "mode_to_result": {
+        "start": "sew16S2",
+        "end": "io_out_bits_res_data[34]",
+        "slack_ns": 9.57232,
+        "budget_ns": 0.42768
+      },
+      "sum_to_result": {
+        "start": "sum[15]",
+        "end": "io_out_bits_res_data[15]",
+        "slack_ns": 9.65592,
+        "budget_ns": 0.34408
+      }
+    },
+    "e16": {
+      "input_to_product": {
+        "start": "io_in_bits_data_src_0[102]",
+        "end": "products_6[30]",
+        "slack_ns": 7.84526,
+        "budget_ns": 2.15474
+      },
+      "product_to_sum": {
+        "start": "products_0[2]",
+        "end": "sum[34]",
+        "slack_ns": 8.16403,
+        "budget_ns": 1.83597
+      },
+      "mode_to_result": {
+        "start": "sew16S2",
+        "end": "io_out_bits_res_data[34]",
+        "slack_ns": 9.57232,
+        "budget_ns": 0.42768
+      },
+      "sum_to_result": {
+        "start": "sum[34]",
+        "end": "io_out_bits_res_data[34]",
+        "slack_ns": 9.58363,
+        "budget_ns": 0.41637
+      }
+    }
+  }
+}

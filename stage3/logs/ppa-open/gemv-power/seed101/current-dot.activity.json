@@ -1,0 +1,20 @@
+{
+  "initial_high_records_removed": 39154,
+  "added_single_bit_aliases": [
+    "dut.vimacs_0._GEN_35",
+    "dut.vimacs_0._GEN_36",
+    "dut.vimacs_0._GEN_37",
+    "dut.vimacs_0._GEN_38",
+    "dut.vimacs_0._partProd_11_boothDouble_T_3",
+    "dut.vimacs_0._partProd_27_boothDouble_T_3",
+    "dut.vimacs_0.uopIdxS2",
+    "dut.vimacs_1._GEN_34",
+    "dut.vimacs_1._GEN_36",
+    "dut.vimacs_1._GEN_37",
+    "dut.vimacs_1._GEN_38",
+    "dut.vimacs_1._partProd_11_boothDouble_T_3",
+    "dut.vimacs_1._partProd_27_boothDouble_T_3",
+    "dut.vimacs_1.uopIdxS1",
+    "dut.vimacs_1.uopIdxS2"
+  ]
+}
