@@ -3620,7 +3620,12 @@
     {
       "path": "提交材料/README.md",
       "role": "报告、复现说明与入口",
-      "bytes": 781
+      "bytes": 892
+    },
+    {
+      "path": "提交材料/SKIProject_选拔赛答辩.pptx",
+      "role": "选拔赛答辩演示",
+      "bytes": 101525
     },
     {
       "path": "提交材料/作品验证证明材料.zip",
